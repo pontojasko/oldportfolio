@@ -1,14 +1,24 @@
 @import "tailwindcss";
 
+
 :root {
     --background: #CC915E;
   --foreground: #461901;
 }
 
+@theme {
+    --text-tenis: 12rem;
+}
+
+
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
     --font-serifa: var(--font-LibertinusSerif);
+
+
+
 }
 
 @media (prefers-color-scheme: dark) {
@@ -25,6 +35,7 @@ body {
   color: var(--foreground);
   font-family: var(--font-LibertinusSerif), Arial, Helvetica, sans-serif;
   user-select: none;
+    /* cursor: url('/images/cursor.png'), auto; */
 
 
 }
