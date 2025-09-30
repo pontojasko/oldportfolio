@@ -4,6 +4,7 @@ import "./globals.css";
 
 
 
+
 const LibertinusSerif = Libertinus_Serif({
     variable: "--font-LibertinusSerif",
     weight: "400",
@@ -24,8 +25,7 @@ export default function RootLayout({
 
     <html lang="pt-br">
       <body
-        className={`${LibertinusSerif.variable} antialiased`}
-      >
+        className={`${LibertinusSerif.variable} antialiased`}>
         {children}
       </body>
     </html>
