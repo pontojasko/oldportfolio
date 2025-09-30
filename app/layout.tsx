@@ -1,3 +1,4 @@
+
 import type {Metadata} from "next";
 import { Libertinus_Serif} from "next/font/google";
 import "./globals.css";
