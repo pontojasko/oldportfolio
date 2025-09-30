@@ -1,7 +1,7 @@
 import type {Metadata} from "next";
 import { Libertinus_Serif} from "next/font/google";
 import "./globals.css";
-
+import { motion } from "motion/react"
 
 
 
@@ -26,6 +26,7 @@ export default function RootLayout({
     <html lang="pt-br">
       <body
         className={`${LibertinusSerif.variable} antialiased`}>
+
         {children}
       </body>
     </html>

@@ -7,7 +7,17 @@ import { motion } from "motion/react"
 
 export default function Home() {
   return (
-      <div>
+
+          <motion.div initial="pageInitial" animate="pageAnimate" variants={{
+              pageInitial: {
+                  opacity: 0
+              },
+              pageAnimate: {
+                  opacity: 1,
+                  transition: {duration: 2.5}
+              },
+
+          }}>
 
 
           <section>
@@ -16,7 +26,7 @@ export default function Home() {
                   <motion.div whileHover={{ scale: 1.2 }}
                               whileTap={{ scale: 1.1 }}>
 
-                  <Link href="/mais" className="no-underline text-current     user-select: none;  ">
+                  <Link href="/aneios" className="no-underline text-current     user-select: none;  ">
 
                   <h1 className="text-9xl">
                       jasko
@@ -32,7 +42,8 @@ export default function Home() {
 
           </section>
 
+          </motion.div>
 
-      </div>
+
   );
 }
