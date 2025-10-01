@@ -11,6 +11,7 @@
 @theme {
     --text-tenis: 12rem;
     --color-off-white: #FAEBD7;
+    --color-off-white-500: #f3e5d5;
 }
 
 
@@ -32,10 +33,61 @@
 }
 
 
+
+.custom-list-triangle > li {
+
+    @apply relative pl-8 mb-2; /* pl-4 = 16px (um pouco mais que 15px); mb-2 = 8px */
+}
+
+/* Cria o triângulo usando o pseudo-elemento ::before */
+.custom-list-triangle > li::before {
+    content: "";
+    position: absolute;
+    @apply absolute left-0 top-[10px];
+
+    /* === o truque do triângulo === */
+    width: 0;
+    height: 0;
+    /*
+      As propriedades border-top, border-bottom e border-left
+      não possuem utilitários diretos no Tailwind, por isso
+      usamos as propriedades CSS puras.
+    */
+    border-top: 10px solid transparent; /* borda superior transparente */
+    border-bottom: 10px solid transparent; /* borda inferior transparente */
+    border-left: 13px solid #461901; /* borda lateral (o triângulo, cor azul) */
+}
+
+
 @layer base {
-    li {
-        @apply transform transition duration-200 hover:scale-105;
+
+    /* Classe para aplicar na tag <ul> ou <ol> */
+    .custom-list-triangle {
+        /* 1. Remove o marcador padrão: list-style-type: none;
+          2. Adiciona padding: padding-left: 20px;
+        */
+        @apply list-none pl-5; /* usando pl-5, que equivale a 1.25rem = 20px */
     }
+
+
+    li {
+        @apply transform transition duration-200 hover:scale-105 ;
+    }
+
+
+
+    ul {
+        @apply list-none
+    }
+}
+
+
+a {
+    @apply  hover:cursor-alias
+}
+
+p {
+@apply transform transition duration-200 hover:scale-105 ;
 }
 
 
@@ -129,3 +181,4 @@ section .air.air4{
         transform: translateX(0%);
     }
 }
+
