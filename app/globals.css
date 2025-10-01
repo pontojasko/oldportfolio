@@ -4,10 +4,13 @@
 :root {
     --background: #CC915E;
   --foreground: #461901;
+    --h-sexo: 44rem;
+
 }
 
 @theme {
     --text-tenis: 12rem;
+    --color-off-white: #FAEBD7;
 }
 
 
@@ -29,6 +32,13 @@
 }
 
 
+@layer base {
+    li {
+        @apply transform transition duration-200 hover:scale-105;
+    }
+}
+
+
 
 body {
   background: var(--background);
@@ -36,6 +46,7 @@ body {
   font-family: var(--font-LibertinusSerif), Arial, Helvetica, sans-serif;
   user-select: none;
     /* cursor: url('/images/cursor.png'), auto; */
+
 
 
 }

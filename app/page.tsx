@@ -64,7 +64,7 @@ export default function Home() {
 
 
 
-                  <h1 className="text-tenis">
+                  <h1 className="text-9xl sm:text-tenis">
                       jasko
                   </h1>
 
