@@ -36,48 +36,60 @@ body {
     color: var(--foreground);
     font-family: var(--font-LibertinusSerif), Arial, Helvetica, sans-serif;
     user-select: none;
-    /* cursor: url('/images/cursor.png'), auto; */
 }
 
 /* Links */
-a {
-    @apply hover:cursor-alias;
+a:hover {
+    cursor: alias;
 }
 
 /* Parágrafos */
 p {
-    @apply transform transition duration-200 hover:scale-105;
+    transform: scale(1);
+    transition: transform 200ms;
+}
+
+p:hover {
+    transform: scale(1.05);
 }
 
 /* === LISTA CUSTOMIZADA COM TRIÂNGULO === */
-@layer base {
-    .custom-list-triangle {
-        @apply list-none pl-5;
-    }
+.custom-list-triangle {
+    list-style: none;
+    padding-left: 2rem;
+}
 
-    .custom-list-triangle > li {
-        @apply relative pl-8 mb-2;
-    }
+.custom-list-triangle > li {
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 0.5rem;
+}
 
-    .custom-list-triangle > li::before {
-        content: "";
-        @apply absolute left-0 top-[10px];
-        width: 0;
-        height: 0;
-        border-top: 10px solid transparent;
-        border-bottom: 10px solid transparent;
-        border-left: 13px solid #461901;
-    }
+.custom-list-triangle > li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 13px solid #461901;
+}
 
-    /* Efeito hover em todos os li */
-    li {
-        @apply transform transition duration-200 hover:scale-105;
-    }
+/* Efeito hover em todos os li */
+li {
+    transform: scale(1);
+    transition: transform 200ms;
+}
 
-    /* Remove list-style de todos os ul */
-    ul {
-        @apply list-none;
-    }
+li:hover {
+    transform: scale(1.05);
+}
+
+/* Remove list-style de todos os ul */
+ul {
+    list-style: none;
 }
 
 /* === ANIMAÇÃO DE ONDAS === */
