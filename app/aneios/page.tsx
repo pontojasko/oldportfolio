@@ -40,7 +40,6 @@ export default function Home() {
                                     <h1 className="text-6xl transform transition duration-600 hover:scale-102"
                                         style={{ marginBottom: '2rem'}}>projetos</h1>
                                     <ul className="custom-list-triangle text-4xl">
-                                        <li><a href="https://picasclub.app">picasclub</a></li>
                                         <li><a href="https://github.com/pontojasko/geradordeestudos">geradordeestudos</a></li>
                                         <li><a href="https://github.com/pontojasko/jasko480paixador">480paixador</a></li>
                                         <li><a href="https://heitorjasko.itch.io/belzeboobs">belzeboobs</a></li>
