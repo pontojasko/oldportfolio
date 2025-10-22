@@ -10,6 +10,9 @@
     --text-tenis: 12rem;
     --color-off-white: #FAEBD7;
     --color-off-white-500: #f3e5d5;
+
+
+    --breakpoint-4xl: 120rem;
 }
 
 @theme inline {
@@ -40,7 +43,7 @@ body {
 
 /* Links */
 a:hover {
-    cursor: alias;
+    cursor: default;
 }
 
 /* Parágrafos */

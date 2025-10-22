@@ -64,18 +64,19 @@ export default function Home() {
 
 
 
-                  <h1 className="text-9xl sm:text-tenis">
+                  <h1 className="text-9xl sm:text-tenis sm:max-2xl:">
                       jasko
                   </h1>
 
 
                   </motion.div>
               </div>
+              <div>
               <div className='air air1'></div>
               <div className='air air2'></div>
               <div className='air air3'></div>
               <div className='air air4'></div>
-
+              </div>
           </section>
 
 

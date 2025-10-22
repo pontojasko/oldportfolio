@@ -1,6 +1,6 @@
 'use client';
 import { motion } from "motion/react"
-import { Link } from 'react-router-dom';
+
 
 export default function Home() {
     return (
@@ -22,12 +22,16 @@ export default function Home() {
 
                 {/**/}
 
+            <header>
 
+            </header>
 
                 <div className="flex flex-col justify-center h-screen items-center">
 
                     <div className="flex justify-center items-center min-h-screen">
-                        <div className="bg-off-white w-screen h-screen rounded-none flex flex-col sm:w-2xl sm:h-[50rem] sm:rounded-lg">
+                        <div className="bg-off-white w-screen h-screen rounded-none flex flex-col  sm:w-2xl  sm:h-[50rem] sm:max-h-screen sm:max-w-screen
+
+                         sm:rounded-lg">
 
                             <header className=" h-40 flex flex-col justify-center items-center sm:rounded-lg">
                                 <h1 className="text-gray-900 text-7xl block transform transition duration-600 hover:scale-102">olá!</h1>
@@ -57,9 +61,6 @@ export default function Home() {
 
 
                 </div>
-
-
-
 
             </motion.div>
 
