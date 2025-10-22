@@ -54,7 +54,7 @@ export default function Home() {
                             <footer className="h-24 w-full gap-10 flex justify-center items-center">
                                 <p><a href="https://github.com/pontojasko">github</a></p>
                                 <p><a href="https://instagram.com/heitorjasko">instagram</a></p>
-                                <p><a href="https://x.com/heitorjasko">twitter</a></p>
+                                <p><a href="https://linkedin.com/in/heitorjasko">linkedin</a></p>
                             </footer>
                         </div>
                     </div>
