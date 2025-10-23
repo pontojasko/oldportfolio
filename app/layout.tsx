@@ -14,7 +14,7 @@ const LibertinusSerif = Libertinus_Serif({
 
 export const metadata: Metadata = {
   title: "jasko",
-  description: "jaskoooooooooo",
+  description: "portfolio :)",
 };
 
 export default function RootLayout({

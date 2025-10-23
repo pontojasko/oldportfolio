@@ -2,7 +2,7 @@
 import { motion } from "motion/react"
 
 
-export default function Home() {
+export default function Aneios() {
     return (
 
 
@@ -28,8 +28,12 @@ export default function Home() {
 
                 <div className="flex flex-col justify-center h-svh items-center">
 
-                    <div className="flex justify-center items-center min-h-svh">
-                        <div className="bg-off-white w-screen h-svh rounded-none flex flex-col  sm:w-2xl  sm:h-[50rem] sm:max-h-screen sm:max-w-screen
+                    <div className="flex justify-center items-center min-h-svh ">
+                        <div className="bg-off-white w-screen h-svh rounded-none flex flex-col
+
+                  md:h-svh md:w-svw md:max-h-svh md:max-w-svw
+                  lg:h-svh lg:w-svw lg:max-h-[80svh] lg:max-w-2xl
+                  xl:h-svh xl:w-svw xl:max-h-[80svh] xl:max-w-[35svw]
 
                          sm:rounded-lg">
 
