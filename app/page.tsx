@@ -54,7 +54,11 @@ export default function Home() {
 
           <section className="relative overflow-hidden">
 
-              <div className=" flex justify-center h-screen items-center no-underline text-current     user-select: none">
+
+
+
+
+              <div className=" flex justify-center h-svh items-center no-underline text-current     user-select: none">
 
 
                   <motion.div   whileHover={{

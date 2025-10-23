@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-    overflow-y: hidden;
+
     --background: #CC915E;
     --foreground: #461901;
     --h-sexo: 44rem;
@@ -46,7 +46,7 @@ body {
     margin: 0;
     padding: 0;
     overflow-x: hidden; /* pra tirar barra de rolagem */
-    overflow-y: hidden;
+
     user-select: none;
 }
 
