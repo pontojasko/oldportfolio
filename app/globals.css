@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+    overflow-y: hidden;
     --background: #CC915E;
     --foreground: #461901;
     --h-sexo: 44rem;
@@ -28,23 +29,24 @@
     }
 }
 
-/* Reset global */
-* {
-    margin: 0;
-    padding: 0;
-}
+
 
 body {
     background: var(--background);
     color: var(--foreground);
     font-family: var(--font-LibertinusSerif), Arial, Helvetica, sans-serif;
+
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* pra tirar barra de rolagem */
+    overflow-y: hidden;
     user-select: none;
 }
 
-/* Links */
-a:hover {
-    cursor: default;
-}
+
+
+
 
 /* Parágrafos */
 p {
@@ -55,6 +57,16 @@ p {
 p:hover {
     transform: scale(1.05);
 }
+
+/* Links */
+a:hover {
+    cursor: default;
+}
+
+
+
+
+
 
 /* === LISTA CUSTOMIZADA COM TRIÂNGULO === */
 .custom-list-triangle {
@@ -94,6 +106,18 @@ li:hover {
 ul {
     list-style: none;
 }
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* === ANIMAÇÃO DE ONDAS === */
 section {
