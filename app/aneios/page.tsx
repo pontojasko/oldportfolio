@@ -7,7 +7,7 @@ export default function Aneios() {
 
 
 
-        <div className="bg-amber-950">
+        <div className="">
 
             <motion.div className="bg-amber-950" initial="pageInitial" animate="pageAnimate" variants={{
                 pageInitial: {

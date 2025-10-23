@@ -2,7 +2,8 @@
 
 :root {
 
-    --background: #CC915E;
+    --background: #461901;
+    --background2: #CC915E;
     --foreground: #461901;
     --h-sexo: 44rem;
 }
@@ -10,7 +11,7 @@
 @theme {
     --text-tenis: 12rem;
     --color-off-white: #FAEBD7;
-    --color-off-white-500: #f3e5d5;
+    --color-off-white-500: #CC915E;
 
 
     --breakpoint-4xl: 120rem;

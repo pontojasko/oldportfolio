@@ -38,9 +38,12 @@ export default function Home() {
 
     return (
 
+        <section className=" bg-off-white-500 relative overflow-hidden">
 
 
-          <motion.div initial="pageInitial" animate="pageAnimate" variants={{
+
+
+        <motion.div initial="pageInitial" animate="pageAnimate" variants={{
               pageInitial: {
                   opacity: 0
               },
@@ -50,9 +53,6 @@ export default function Home() {
               },
 
           }}>
-
-
-          <section className="relative overflow-hidden">
 
 
 
@@ -81,7 +81,7 @@ export default function Home() {
 
 
                     <Ondas/>
-          </section>
+
 
 
 
@@ -115,7 +115,7 @@ export default function Home() {
 
 
 
-
+        </section>
 
   );
 }
