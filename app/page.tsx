@@ -2,6 +2,7 @@
 import { motion } from "motion/react"
 import { useRouter } from 'next/navigation'
 import { useState } from 'react';
+import {Ondas} from "@/app/components/ondas";
 
 
 
@@ -51,9 +52,11 @@ export default function Home() {
           }}>
 
 
-          <section>
+          <section className="relative overflow-hidden">
 
               <div className=" flex justify-center h-screen items-center no-underline text-current     user-select: none">
+
+
                   <motion.div   whileHover={{
                       scale: 1.1,
                       transition: { duration: 0.5 },
@@ -71,12 +74,9 @@ export default function Home() {
 
                   </motion.div>
               </div>
-              <div>
-              <div className='air air1'></div>
-              <div className='air air2'></div>
-              <div className='air air3'></div>
-              <div className='air air4'></div>
-              </div>
+
+
+                    <Ondas/>
           </section>
 
 
