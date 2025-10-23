@@ -28,8 +28,8 @@ export default function Home() {
 
                 <div className="flex flex-col justify-center h-svh items-center">
 
-                    <div className="flex justify-center items-center min-h-screen">
-                        <div className="bg-off-white w-screen h-screen rounded-none flex flex-col  sm:w-2xl  sm:h-[50rem] sm:max-h-screen sm:max-w-screen
+                    <div className="flex justify-center items-center min-h-svh">
+                        <div className="bg-off-white w-screen h-svh rounded-none flex flex-col  sm:w-2xl  sm:h-[50rem] sm:max-h-screen sm:max-w-screen
 
                          sm:rounded-lg">
 
