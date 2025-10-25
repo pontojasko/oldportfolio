@@ -1,7 +1,5 @@
-/* 1. Importações e Camadas */
-@import "tailwindcss/base";
-@import "tailwindcss/components";
-@import "tailwindcss/utilities";
+@import "tailwindcss";
+
 
 /* 2. Variáveis de Cor (IDÊNTICAS AO ORIGINAL) */
 :root {
