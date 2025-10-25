@@ -1,4 +1,27 @@
+import { data } from "@/app/data/data";
+import { useState } from "react";
+
 export const Navegacao = () => {
+  const [estadoatual, setEstadoatual] = useState(data);
+  const [historico, setHistorico] = useState([]);
+
+  const clicar = (lugar) => {
+    if (lugar.children && lugar.children.length > 0) {
+      setEstadoatual(lugar);
+      setHistorico([...historico, estadoatual]);
+    } else {
+      window.location.assign(lugar.link);
+    }
+  };
+
+  const voltar = (lugar) => {
+    const ultimovisto = historico[historico.length - 1];
+    setHistorico(historico.slice(0, -1));
+    setEstadoatual(ultimovisto);
+  };
+
+  const fds = estadoatual.children || [];
+
   return (
     <div className="flex flex-col justify-center h-svh items-center">
       <div className="flex justify-center items-center min-h-svh ">
@@ -11,7 +34,7 @@ export const Navegacao = () => {
 
                          sm:rounded-lg"
         >
-          <header className=" h-40 flex flex-col justify-center items-center sm:rounded-lg">
+          <header className="  h-40 flex flex-col justify-center items-center sm:rounded-lg">
             <h1 className="text-gray-900 text-7xl block transform transition duration-600 hover:scale-102">
               olá!
             </h1>
@@ -20,28 +43,27 @@ export const Navegacao = () => {
             </h2>
           </header>
 
-          <div className="flex-grow flex items-center">
+          <div className="flex-grow flex items-start ">
             <div className="w-1/12"></div>
+
             <div className="flex flex-col">
               <h1 className="text-6xl transform transition duration-600 hover:scale-102 mb-8">
-                projetos
+                {estadoatual.nome}
               </h1>
+
               <ul className="custom-list-triangle text-4xl">
-                <li>
-                  <a href="https://github.com/pontojasko/geradordeestudos">
-                    geradordeestudos
-                  </a>
-                </li>
-                <li>
-                  <a href="https://github.com/pontojasko/jasko480paixador">
-                    480paixador
-                  </a>
-                </li>
-                <li>
-                  <a href="https://heitorjasko.itch.io/belzeboobs">
-                    belzeboobs
-                  </a>
-                </li>
+                {fds.map((lugar) => {
+                  return (
+                    <li key={lugar.id} onClick={() => clicar(lugar)}>
+                      {lugar.id}
+                    </li>
+                  );
+                })}
+                {historico.length > 0 && (
+                  <li className="text-3xl font-semibold" onClick={voltar}>
+                    voltar
+                  </li>
+                )}
               </ul>
             </div>
           </div>
