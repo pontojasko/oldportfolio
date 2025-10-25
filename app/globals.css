@@ -80,6 +80,14 @@ a:hover {
   margin-bottom: 0.5rem;
 }
 
+.custom-list-triangle4 {
+    list-style: none;
+    padding-left: 5rem;
+    position: relative;
+    padding-left: 4rem;
+    margin-bottom: 0.5rem;
+}
+
 .custom-list-triangle > li::before {
   content: "";
   position: absolute;
