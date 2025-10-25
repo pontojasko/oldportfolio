@@ -1,6 +1,6 @@
 export const data = {
   id: "root",
-  nome: "jasko",
+  nome: "jasko/",
   children: [
     {
       id: "sites",
@@ -15,6 +15,18 @@ export const data = {
           id: "mukeka",
           nome: "mukeka",
           link: "https://mukeka1.vercel.app/",
+        },
+
+        {
+          id: "em andamento",
+          nome: "jasko/sites/andamento",
+          children: [
+            {
+              id: "nexura.erp",
+              nome: "nexura.erp",
+              link: "https://nexuraerp.vercel.app/",
+            },
+          ],
         },
       ],
     },

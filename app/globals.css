@@ -1,188 +1,198 @@
-@import "tailwindcss";
+/* 1. Importações e Camadas */
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
 
+/* 2. Variáveis de Cor (IDÊNTICAS AO ORIGINAL) */
 :root {
-  --background: #461901;
-  --background2: #cc915e;
-  --foreground: #461901;
-  --h-sexo: 44rem;
-}
-
-@theme {
-  --text-tenis: 12rem;
-  --color-off-white: #faebd7;
-  --color-off-white-500: #cc915e;
-
-  --breakpoint-4xl: 120rem;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-serifa: var(--font-LibertinusSerif);
+    --background: #461901; /* Original: Fundo Escuro (Modo Claro) */
+    --background2: #cc915e;
+    --foreground: #461901; /* Original: Cor Principal (Modo Claro) */
+    --h-sexo: 44rem;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #cc915e;
-    --foreground: #461901;
-  }
+    :root {
+        --background: #cc915e; /* Original: Fundo Claro (Modo Escuro) */
+        --foreground: #461901; /* Original: Cor Principal (Modo Escuro) */
+    }
 }
 
+/* 3. Configuração de Tema Tailwind (@theme) */
+@theme {
+    /* Tamanho de Fonte Customizado (Tailwind Utility) */
+    --text-tenis: 12rem;
+
+    /* Cores Customizadas (Mantidas idênticas e nomeadas para serem usadas no Tailwind) */
+    --color-off-white: #faebd7;
+    --color-off-white-500: #cc915e;
+
+    /* Breakpoint Customizado */
+    --breakpoint-4xl: 120rem;
+}
+
+@theme inline {
+    /* Mapeamento para as variáveis customizadas do root */
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-serifa: var(--font-LibertinusSerif);
+}
+
+
+/* 4. Estilos Base (Body) */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-LibertinusSerif), Arial, Helvetica, sans-serif;
+    /* Usa as variáveis de cor do :root (que mudam com o dark mode) */
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-LibertinusSerif), Arial, Helvetica, sans-serif;
 
-  /* MUDANÇA AQUI: use 100svh para garantir que o conteúdo inferior sempre caiba */
-  height: 100svh;
-
-  /* Fallback para navegadores que não suportam svh */
-  height: 100dvh;
-
-  margin: 0;
-  padding: 0;
-  overflow-x: hidden; /* pra tirar barra de rolagem */
-
-  user-select: none;
-}
-
-/* Recomendação extra: para cobrir os navegadores que não suportam */
-@supports (height: 100svh) {
-  body {
+    /* MELHORIA: Viewport Units modernizadas e fallbacks */
     height: 100svh;
-  }
+    height: 100dvh;
+
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    user-select: none;
 }
 
-/* Parágrafos */
-p {
-  transform: scale(1);
-  transition: transform 200ms;
+/* 5. Estilos de Interatividade (Hovers) */
+p, li {
+    transform: scale(1);
+    transition: transform 200ms ease-in-out;
 }
 
-p:hover {
-  transform: scale(1.05);
+p:hover, li:hover {
+    transform: scale(1.05);
 }
 
-/* Links */
 a:hover {
-  cursor: default;
+    cursor: default;
 }
 
-/* === LISTA CUSTOMIZADA COM TRIÂNGULO === */
-.custom-list-triangle {
-  list-style: none;
-  padding-left: 2rem;
-}
-
-.custom-list-triangle > li {
-  position: relative;
-  padding-left: 2rem;
-  margin-bottom: 0.5rem;
-}
-
-.custom-list-triangle4 {
+/* 6. Listas e Estrutura */
+ul {
     list-style: none;
-    padding-left: 5rem;
+    padding: 0; /* Adicionado para remover o padding padrão do navegador */
+}
+
+/* === LISTA CUSTOMIZADA COM TRIÂNGULO (Entrada) === */
+.triangulo {
+    list-style: none; /* Redundante com o `ul`, mas mantido para segurança */
+    padding-left: 2rem;
+}
+
+.triangulo > li {
     position: relative;
-    padding-left: 4rem;
+    padding-left: 2rem;
     margin-bottom: 0.5rem;
 }
 
-.custom-list-triangle > li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 10px;
-  width: 0;
-  height: 0;
-  border-top: 10px solid transparent;
-  border-bottom: 10px solid transparent;
-  border-left: 13px solid #461901;
+.triangulo > li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%; /* MELHORIA: Centraliza verticalmente */
+    transform: translateY(-50%); /* MELHORIA: Centraliza verticalmente */
+    /* Mantido o seu valor original, mas usando a variável para se adaptar ao Dark Mode */
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 13px solid var(--foreground); /* USANDO A VARIÁVEL DE COR FOREGROUND */
 }
 
-/* Efeito hover em todos os li */
-li {
-  transform: scale(1);
-  transition: transform 200ms;
+/* === LISTA CUSTOMIZADA COM TRIÂNGULO (Saída) === */
+.triangulosair {
+    list-style: none; /* Redundante com o `ul`, mas mantido para segurança */
+    padding-left: 2rem;
 }
 
-li:hover {
-  transform: scale(1.05);
+.triangulosair > li {
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 0.5rem;
 }
 
-/* Remove list-style de todos os ul */
-ul {
-  list-style: none;
+
+.triangulosair > li::before {
+    content: "";
+    position: absolute;
+    left: -2px;
+    top: 50%; /* MELHORIA: Centraliza verticalmente */
+    transform: translateY(-50%); /* MELHORIA: Centraliza verticalmente */
+    /* Mantido o seu valor original, mas usando a variável para se adaptar ao Dark Mode */
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 13px solid var(--foreground); /* USANDO A VARIÁVEL DE COR FOREGROUND */
 }
 
-/* css desnecessario pra ondas */
+/* 7. CSS Ondas (Mantido intocável) */
 
 section .air {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 180px;
-  background: url("../public/images/wave.png");
-  background-size: 1000px 190px;
-  background-repeat: repeat-x;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 180px;
+    background: url("../public/images/wave.png");
+    background-size: 1000px 190px;
+    background-repeat: repeat-x;
 }
 
 .air.air1 {
-  animation: wave 30s linear infinite;
-  z-index: 1000;
-  opacity: 1;
-  animation-delay: 0s;
-  bottom: 0;
+    animation: wave 30s linear infinite;
+    z-index: 1000;
+    opacity: 1;
+    animation-delay: 0s;
+    bottom: 0;
 }
 
 .air.air2 {
-  animation: wave2 15s linear infinite;
-  z-index: 999;
-  opacity: 0.5;
-  animation-delay: -5s;
-  bottom: 10px;
+    animation: wave2 15s linear infinite;
+    z-index: 999;
+    opacity: 0.5;
+    animation-delay: -5s;
+    bottom: 10px;
 }
 
 .air.air3 {
-  animation: wave 30s linear infinite;
-  z-index: 998;
-  opacity: 0.2;
-  animation-delay: -2s;
-  bottom: 15px;
+    animation: wave 30s linear infinite;
+    z-index: 998;
+    opacity: 0.2;
+    animation-delay: -2s;
+    bottom: 15px;
 }
 
 .air.air4 {
-  animation: wave2 5s linear infinite;
-  z-index: 997;
-  opacity: 0.7;
-  animation-delay: -5s;
-  bottom: 20px;
+    animation: wave2 5s linear infinite;
+    z-index: 997;
+    opacity: 0.7;
+    animation-delay: -5s;
+    bottom: 20px;
 }
 
 @keyframes wave {
-  0% {
-    background-position-x: 0;
-  }
-  100% {
-    background-position-x: 1000px;
-  }
+    0% {
+        background-position-x: 0;
+    }
+    100% {
+        background-position-x: 1000px;
+    }
 }
 
 @keyframes wave2 {
-  0% {
-    background-position-x: 0;
-  }
-  100% {
-    background-position-x: -1000px;
-  }
+    0% {
+        background-position-x: 0;
+    }
+    100% {
+        background-position-x: -1000px;
+    }
 }
 
 @keyframes swell {
-  0% {
-    transform: translateX(-50%);
-  }
-  100% {
-    transform: translateX(0%);
-  }
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
 }

@@ -51,7 +51,7 @@ export const Navegacao = () => {
                 {estadoatual.nome}
               </h1>
 
-              <ul className="custom-list-triangle text-4xl">
+              <ul className="triangulo text-4xl">
                 {fds.map((lugar) => {
                   return (
                     <li key={lugar.id} onClick={() => clicar(lugar)}>
@@ -59,12 +59,14 @@ export const Navegacao = () => {
                     </li>
                   );
                 })}
-                {historico.length > 0 && (
+              </ul>
+              {historico.length > 0 && (
+                <ul className="triangulosair p-2">
                   <li className="text-3xl font-semibold" onClick={voltar}>
                     voltar
                   </li>
-                )}
-              </ul>
+                </ul>
+              )}
             </div>
           </div>
 
