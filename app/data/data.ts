@@ -6,11 +6,11 @@ export const data = {
       id: "sites",
       nome: "jasko/sites",
       children: [
-        {
-          id: "picasclub",
-          nome: "picasclub",
-          link: "https://picasclub.app/",
-        },
+        // {
+        //   id: "picasclub",
+        //   nome: "picasclub",
+        //   link: "https://picasclub.app/",
+        // },
         {
           id: "mukeka",
           nome: "mukeka",
