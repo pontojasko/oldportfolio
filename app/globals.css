@@ -11,8 +11,7 @@
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --background: #cc915e; /* Original: Fundo Claro (Modo Escuro) */
-        --foreground: #461901; /* Original: Cor Principal (Modo Escuro) */
+
     }
 }
 
