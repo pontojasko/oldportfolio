@@ -12,33 +12,26 @@ export const data = {
         //   link: "https://picasclub.app/",
         // },
         {
-          id: "mukeka",
-          nome: "mukeka",
-          link: "https://mukeka1.vercel.app/",
-        },
-
-        {
-          id: "em andamento",
-          nome: "jasko/sites/andamento",
-          children: [
-            {
-              id: "nexura.erp",
-              nome: "nexura.erp",
-              link: "https://nexuraerp.vercel.app/",
-            },
-          ],
+          id: "benius",
+          nome: "benius",
+          link: "https://benius.jasko.dev/",
         },
       ],
     },
 
     {
-      id: "antigos",
+      id: "legado",
       nome: "jasko/antigos",
       children: [
         {
           id: "480paixador",
           nome: "480paixador",
           link: "https://github.com/pontojasko/jasko480paixador",
+        },
+                {
+          id: "mukeka",
+          nome: "mukeka",
+          link: "https://mukeka.jasko.dev",
         },
         {
           id: "belzeboobs",
