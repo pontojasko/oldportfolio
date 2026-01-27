@@ -35,6 +35,19 @@
 
 }
 
+.grain-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('grain.gif');
+  opacity: 0.08;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+  z-index: 9999;
+}
+
 
 /* 4. Estilos Base (Body) */
 body {

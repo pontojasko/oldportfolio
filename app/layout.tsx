@@ -22,7 +22,9 @@ export default function RootLayout({
   return (
     <html>
       <body className={`${LibertinusSerif.variable} antialiased`}>
+        <div className="grain-overlay"></div>
         {children}
+        
       </body>
     </html>
   );
