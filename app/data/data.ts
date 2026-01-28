@@ -33,11 +33,11 @@ export const data = {
           nome: "mukeka",
           link: "https://mukeka.jasko.dev",
         },
-        {
-          id: "belzeboobs",
-          nome: "belzeboobs",
-          link: "https://heitorjasko.itch.io/belzeboobs",
-        },
+        // {
+        //   id: "belzeboobs",
+        //   nome: "belzeboobs",
+        //   link: "https://heitorjasko.itch.io/belzeboobs",
+        // },
         {
           id: "gerador de estudos",
           nome: "gerador de estudos",
