@@ -21,6 +21,12 @@ export const data = {
           link: "https://tasty.jasko.dev/",
           description: "aqui nao tem sites",
         },
+        {
+          id: "newportfolio",
+          nome: "new portfolio",
+          link: "https://jasko.dev/",
+          description: "aqui nao tem sites",
+        },
       ],
     },
 
