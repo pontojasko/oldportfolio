@@ -1,8 +1,8 @@
 <picture>
-  <a href="https://old.jasko.dev/">
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=70&duration=100&pause=4000&color=FFFFFF&center=true&vCenter=true&width=370&height=70&lines=old.jasko.dev">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=70&duration=1000&pause=4000&color=000000&center=true&vCenter=true&width=370&height=70&lines=old.jasko.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=70&duration=1000&pause=4000&color=000000&center=true&vCenter=true&width=370&height=70&lines=old.jasko.dev" alt="Typing SVG" />
+  <a href="https://old.jasko.tech/">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=70&duration=100&pause=4000&color=FFFFFF&center=true&vCenter=true&width=370&height=70&lines=old.jasko.tech">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=70&duration=1000&pause=4000&color=000000&center=true&vCenter=true&width=370&height=70&lines=old.jasko.tech">
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=70&duration=1000&pause=4000&color=000000&center=true&vCenter=true&width=370&height=70&lines=old.jasko.tech" alt="Typing SVG" />
   </a>
 </picture>
 
@@ -28,8 +28,8 @@ no react-router involved in the folder navigation. just `useState` and a plain a
 ```
 jasko/
 ├── sites/
-│   ├── benius → benius.jasko.dev
-│   └── tasty  → tasty.jasko.dev
+│   ├── benius → benius.jasko.tech
+│   └── tasty  → tasty.jasko.tech
 └── ...
 ```
 

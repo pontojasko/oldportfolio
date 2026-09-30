@@ -11,20 +11,20 @@ export const data = {
         {
           id: "benius",
           nome: "benius",
-          link: "https://benius.jasko.dev/",
+          link: "https://benius.jasko.tech/",
           description: "aqui nao tem sites",
         },
 
         {
           id: "tasty",
           nome: "tasty",
-          link: "https://tasty.jasko.dev/",
+          link: "https://tasty.jasko.tech/",
           description: "aqui nao tem sites",
         },
         {
           id: "newportfolio",
           nome: "new portfolio",
-          link: "https://jasko.dev/",
+          link: "https://jasko.tech/",
           description: "aqui nao tem sites",
         },
       ],
